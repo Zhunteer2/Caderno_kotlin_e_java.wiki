@@ -7,7 +7,6 @@
 e em seguida o "ola mundo" aparecerá no console ao lado.
 
 ***
-
 # Atividade 3 ola mundo em java 
 
 
@@ -16,4 +15,4 @@ Para criar a uma variável podem ser usados uma dessas linhas de código
    `val variávelNome = value
 
    var variávelNome = value`
-### as variáveis ​​declaradas com a var palavra-chave podem ser alteradas/modificadas , enquanto as val variáveis ​​não .
+* as variáveis ​​declaradas com a var palavra-chave podem ser alteradas/modificadas , enquanto as val variáveis ​​não .
